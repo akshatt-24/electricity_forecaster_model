@@ -1,0 +1,50 @@
+# ── Core data
+pandas==2.2.2
+numpy==1.26.4
+requests==2.32.3
+
+# Open-Meteo (no API key needed for weather)
+openmeteo-requests==1.3.0
+requests-cache==1.2.1
+retry-requests==2.0.0
+
+# ── ML / modeling
+scikit-learn==1.5.0
+xgboost==2.1.0
+joblib==1.4.2
+
+# Prophet — optional, install separately if needed:
+#   pip install prophet
+# (has heavy dependencies: pystan, cmdstanpy)
+# prophet==1.1.5
+
+# SHAP — optional, for explainability notebook only
+# pip install shap
+# shap==0.45.1
+
+# ── MLflow — 2.9.2 is the last version that does NOT require setuptools
+# mlflow 2.14+ breaks on Python 3.12 due to removed setuptools dependency
+mlflow==2.9.2
+
+# ── Scheduling / pipeline
+apscheduler==3.10.4
+
+# ── Database
+sqlalchemy==2.0.30
+
+# ── API serving
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+
+# ── Dashboard
+streamlit==1.36.0
+plotly==5.22.0
+
+# Holiday calendar (optional — gracefully disabled if missing)
+# pandas-market-calendars==4.4.1
+
+# ── Utilities
+python-dotenv==1.0.1
+loguru==0.7.2
+httpx==0.27.0

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Data (don't commit CSVs or SQLite DBs)
+data/*.db
+data/*.csv
+data/*.png
+
+# Models (large binaries)
+models/*.joblib
+
+# MLflow
+mlruns/
+mlflow_runs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+*.swp
